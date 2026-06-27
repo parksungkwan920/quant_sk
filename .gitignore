@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 캐시·로그·산출물
+.cache/
+*.log
+web/.streamlit_*.log
+backtest_result.csv
+strategy_comparison.csv
+chart_*.png
+_report_chart.png
+report.html
+
+# 비밀키 — 절대 커밋 금지
+.streamlit/secrets.toml
+*.key
+.env

@@ -1,0 +1,12 @@
+# Streamlit 앱 설정
+[theme]
+base = "light"
+primaryColor = "#1D9E75"
+font = "sans serif"
+
+[server]
+headless = true
+# 업로드 한도 등 기본값 사용
+
+[browser]
+gatherUsageStats = false

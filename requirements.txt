@@ -1,0 +1,8 @@
+finance-datareader>=0.9.0
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+pyarrow>=14.0  # Parquet 캐시 (pandas to_parquet/read_parquet 백엔드)
+requests>=2.31  # KIS/키움 REST API 호출
+streamlit>=1.40  # 인터랙티브 웹 백테스터 (web/app.py)
+tzdata  # ZoneInfo("Asia/Seoul") — 윈도우/클린 컨테이너에 tz DB 제공
